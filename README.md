@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 B.Tech student | Aspiring Software Engineer<br>🚀 Passionate about Full Stack Development & Problem Solving<br>🧠 Currently strengthening DSA, core CS fundamentals & real-world projects<br>🎯 Goal: Crack top tech internships, ace GATE, and build scalable products<br><br>💡 I love turning ideas into clean, functional web applications and constantly leveling up my skills.<br>🤝 Open to collaborating on frontend / full-stack projects and hackathons.<br><br>📌 Tech Stack:<br>HTML · CSS · JavaScript · React · Java · C/C++ · Python · MySQL
+💻 B.Tech student | Aspiring Software Engineer<br> Passionate about Full Stack Development & Problem Solving<br>🧠 Currently strengthening DSA, core CS fundamentals & real-world projects<br>🎯 Goal: Crack top tech internships, ace GATE, and build scalable products<br><br>💡 I love turning ideas into clean, functional web applications and constantly leveling up my skills.<br>🤝 Open to collaborating on frontend / full-stack projects and hackathons.<br><br>📌 Tech Stack:<br>HTML · CSS · JavaScript · React · Java · C/C++ · Python · MySQL
 
 
 ## 🌐 Socials:
